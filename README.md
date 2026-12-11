@@ -2,7 +2,7 @@
 
 Sitio web de Nutrite, dietética online de Córdoba. Proyecto final (IEFI) de **Aplicaciones Web 1**, Colegio Universitario IES Siglo 21.
 
-- **Sitio publicado:** https://github.com/Gukoa4/IEFIAW1
+- **Sitio publicado:** https://gukoa4.github.io/IEFIAW1/
 - **Alumno:** Baldini Giuliano — Analista de Sistemas, comisión Noche A
 - **Docente:** Andrés Senn
 
