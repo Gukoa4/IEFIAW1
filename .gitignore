@@ -1,0 +1,10 @@
+node_modules/
+_site/
+.DS_Store
+Thumbs.db
+playwright-report/
+test-results/
+capturas-e2e/
+
+# Material de entrega (informe, slides, speech)
+recursos/
